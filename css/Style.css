@@ -1,0 +1,29 @@
+.kanban-board {
+      display: flex;
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .kanban-column {
+      flex: 1;
+      background: #f8f9fa;
+      border-radius: .5rem;
+      padding: 1rem;
+      min-height: 300px;
+      border: 1px solid #dee2e6;
+    }
+    .kanban-column h5 {
+      text-align: center;
+      margin-bottom: 1rem;
+    }
+    .kanban-item {
+      background: white;
+      border: 1px solid #dee2e6;
+      border-radius: .3rem;
+      padding: .5rem;
+      margin-bottom: .5rem;
+      cursor: grab;
+    }
+    .kanban-column.dragover {
+      background: #e9ecef;
+      border: 2px dashed #0d6efd;
+    }
